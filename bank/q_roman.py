@@ -1,0 +1,72 @@
+"""Component 2 bank: The Julio-Claudian Emperors, 31 BC–AD 68."""
+from bank.anc import X10, SRC, E30
+
+TA, SU, DIO, RG, VP = "Tacitus, Annals", "Suetonius, Lives of the Caesars", "Cassius Dio, Roman History", "Augustus, Res Gestae", "Velleius Paterculus, Roman History"
+QUESTIONS = [
+    # ---------------------------------------------------------- Augustus: power
+    X10("augustus-power", "Explain why Augustus made the Settlement of 27 BC.", ["Need to legitimise power after Actium; avoiding Caesar's fate.", "Provinces with armies kept; the name Augustus.", "2 Judgement."]),
+    X10("augustus-power", "Explain how important tribunician power was to Augustus's position after 23 BC.", ["Second Settlement; tribunicia potestas and maius imperium.", "Popular image; dating of reign.", "2 Judgement."]),
+    X10("augustus-power", "Explain how far the army was the basis of Augustus's power.", ["Legions in his provinces; aerarium militare (AD 6); praetorian guard.", "Senate, auctoritas, the people.", "2 Judgement."]),
+    SRC("augustus-power", RG, "34", "Augustus states that in his sixth and seventh consulships, after ending civil war, he transferred the state from his own power to the senate and people; for this he was named Augustus, and thereafter he excelled everyone in authority, but had no more power than his colleagues in each magistracy.",
+        "how far did Augustus restore the Republic?", ["3 The Res Gestae as self-presentation.", "1 Settlements of 27 and 23 BC; provinces; imperium.", "Tacitus Annals 1.2 contrast."]),
+    SRC("augustus-power", TA, "1.2", "Tacitus writes that Augustus, having won over the soldiers with gifts, the people with grain and everyone with the sweetness of peace, gradually drew to himself the functions of the senate, magistrates and laws, while no one opposed him, the boldest having died in battle or proscription.",
+        "how did Augustus establish his power?", ["3 Tacitus's senatorial hostility, writing c.AD 115.", "1 Actium, settlements, patronage.", "Judgement."]),
+    E30("augustus-power", "How far was Augustus's relationship with the senate based on cooperation?", ["Settlements, senatorial provinces, lectiones.", "Conspiracies; dominance.", "3 Res Gestae, Dio 53, Suetonius."]),
+    E30("augustus-power", "'Augustus's power rested on the army.' How far do you agree?", ["Legions, veterans, guard.", "Auctoritas, propaganda, people.", "3 Sources."]),
+    E30("augustus-power", "To what extent was Augustus's position in 23 BC different from that in 27 BC?", ["Consulship resigned; tribunician power; maius imperium.", "Conspiracy and illness of 23.", "3 Dio 53.32."]),
+    # ---------------------------------------------------------- Augustus: family and image
+    X10("augustus-family", "Explain why Augustus had difficulty securing a successor.", ["Deaths of Marcellus, Agrippa, Gaius and Lucius.", "Tiberius's withdrawal to Rhodes.", "2 Judgement."]),
+    X10("augustus-family", "Explain how far Augustus's building programme supported his image.", ["Forum of Augustus, Ara Pacis, temples restored.", "'Found Rome brick, left marble' (Suetonius Aug. 28).", "2 Judgement."]),
+    X10("augustus-family", "Explain the importance of Agrippa to Augustus.", ["Actium; building; heir designate; tribunician power.", "2 Judgement."]),
+    SRC("augustus-family", SU, "Augustus 28", "Suetonius reports that Augustus so improved the city, which had not been adorned as the dignity of empire required and was liable to floods and fires, that he could rightly boast he had found it built of brick and left it in marble.",
+        "how effectively did Augustus use building to promote his regime?", ["3 Suetonius's anecdotal method.", "1 Ara Pacis, Forum, Mausoleum.", "Judgement."]),
+    SRC("augustus-family", TA, "1.10", "Tacitus reports critics at Augustus's funeral who said that his peace was bloody, that Varus's legions had been lost, and that he had chosen Tiberius as successor not out of affection but so that his own reputation would shine by comparison with a worse man.",
+        "how successful was Augustus's management of the succession?", ["3 Tacitus's framing device of reported opinion.", "1 Deaths of heirs; adoption of Tiberius (AD 4).", "Judgement."]),
+    E30("augustus-family", "How successful was Augustus's moral legislation?", ["Lex Julia (18 BC), Lex Papia Poppaea (AD 9).", "Julia's exile; elite resistance.", "3 Dio, Suetonius, Horace's Carmen Saeculare."]),
+    E30("augustus-family", "'Augustus's succession plans were driven by dynasty rather than ability.' How far do you agree?", ["Marcellus, Gaius and Lucius; Tiberius.", "3 Sources."]),
+    E30("augustus-family", "How far did Augustus's image change over his reign?", ["From triumvir to pater patriae (2 BC).", "Coins, statues, literature.", "3 Prima Porta, Res Gestae."]),
+    # ---------------------------------------------------------- Tiberius
+    X10("tiberius", "Explain why Tiberius's relationship with the senate deteriorated.", ["Hesitation at accession; maiestas trials.", "Sejanus; retirement to Capri.", "2 Judgement."]),
+    X10("tiberius", "Explain how far Sejanus was responsible for the problems of Tiberius's reign.", ["Praetorian camp; Drusus's death; Agrippina's family.", "Fall in AD 31.", "2 Judgement."]),
+    X10("tiberius", "Explain the significance of the death of Germanicus in AD 19.", ["Piso's trial; popular grief; suspicion of Tiberius.", "2 Judgement."]),
+    SRC("tiberius", TA, "4.1", "Tacitus marks the year AD 23 as the turning point when fortune began to turn against Tiberius and he himself to rage or give power to others; the cause was Sejanus, a man of bold and secretive character who gained a strange hold over the emperor.",
+        "how far was Sejanus responsible for the decline of Tiberius's principate?", ["3 Tacitus's structure and moral portrait.", "1 Drusus, Agrippina, Capri.", "Judgement."]),
+    SRC("tiberius", VP, "2.126", "Velleius Paterculus, who served under Tiberius, praises his reign: credit restored to the forum, sedition banished, justice and fairness recalled, and the magistrates given authority.",
+        "how successful was Tiberius as emperor?", ["3 Velleius's flattery; written AD 30.", "1 Provincial administration, finances.", "Contrast with Tacitus."]),
+    E30("tiberius", "How far was Tiberius a successful emperor?", ["Administration, finances, frontiers.", "Senate relations, Sejanus, treason trials.", "3 Tacitus, Suetonius, Velleius."]),
+    E30("tiberius", "'Tiberius was a reluctant emperor.' How far do you agree?", ["Accession debate; Capri.", "3 Tacitus 1.11–13."]),
+    # ---------------------------------------------------------- Gaius
+    X10("gaius", "Explain why Gaius was popular at the start of his reign.", ["Son of Germanicus; end of Tiberius's gloom; generosity.", "2 Judgement."]),
+    X10("gaius", "Explain why Gaius was assassinated in AD 41.", ["Insults to praetorians (Chaerea); senatorial hostility.", "2 Judgement."]),
+    SRC("gaius", SU, "Caligula 22", "Suetonius says that so much for Gaius as emperor; the rest must be told of him as a monster, and describes his claims to divinity and demands for worship.",
+        "how reliable are the sources for the reign of Gaius?", ["3 Suetonius's division into good and bad; hostile senatorial tradition.", "1 Philo's embassy; coins.", "Judgement."]),
+    E30("gaius", "How far was Gaius mad?", ["Illness of AD 37; erratic behaviour.", "Rational autocracy view.", "3 Suetonius, Dio, Philo, Seneca."]),
+    E30("gaius", "'Gaius's reign showed the weaknesses of the principate.' How far do you agree?", ["Lack of checks; praetorians.", "3 Sources."]),
+    # ---------------------------------------------------------- Claudius
+    X10("claudius", "Explain why the praetorians made Claudius emperor in AD 41.", ["Germanicus's brother; donative; senate debating restoration.", "2 Judgement."]),
+    X10("claudius", "Explain how far Claudius's freedmen controlled his government.", ["Narcissus, Pallas, Callistus; bureaux.", "2 Judgement."]),
+    X10("claudius", "Explain why Claudius invaded Britain in AD 43.", ["Military prestige; Verica's appeal.", "2 Judgement."]),
+    SRC("claudius", SU, "Claudius 10", "Suetonius tells how, after Gaius's murder, Claudius hid behind a curtain and was found by a soldier, who hailed him as emperor; he was taken to the praetorian camp and promised each man a gift.",
+        "how did Claudius become emperor?", ["3 Suetonius's mocking tone.", "1 Praetorian power; senate's hesitation.", "Judgement."]),
+    SRC("claudius", TA, "12.1", "Tacitus writes that the murder of Messalina threw the imperial household into turmoil as the freedmen quarrelled over whom Claudius should marry, each backing a candidate.",
+        "how far was Claudius dominated by his wives and freedmen?", ["3 Tacitus's hostile portrayal.", "1 Messalina, Agrippina; Narcissus, Pallas.", "Judgement."]),
+    E30("claudius", "How far was Claudius a successful emperor?", ["Britain, administration, Ostia harbour, aqueducts.", "Senatorial executions; wives.", "3 Tacitus, Suetonius, Dio, Lyon tablet."]),
+    E30("claudius", "'Claudius was controlled by others.' How far do you agree?", ["Freedmen, wives.", "His own policies.", "3 Sources."]),
+    # ---------------------------------------------------------- Nero
+    X10("nero", "Explain how far Seneca and Burrus guided Nero's early reign.", ["Quinquennium; speeches.", "Agrippina's murder (59).", "2 Judgement."]),
+    X10("nero", "Explain why Nero blamed the Christians for the Great Fire of AD 64.", ["Rumours; scapegoats.", "Tacitus 15.44.", "2 Judgement."]),
+    X10("nero", "Explain why Nero fell from power in AD 68.", ["Vindex and Galba; loss of praetorian support.", "2 Judgement."]),
+    SRC("nero", TA, "15.44", "Tacitus writes that to end the rumour that the fire had been ordered, Nero fixed blame on the people called Christians and inflicted cruel punishments, so that pity arose for them, as they seemed to be destroyed not for the public good but for one man's cruelty.",
+        "how did Nero respond to the Great Fire?", ["3 Tacitus's hostility to Nero and to Christians.", "1 Rebuilding, Golden House.", "Judgement."]),
+    SRC("nero", SU, "Nero 38", "Suetonius claims Nero set the city on fire openly and watched from the tower of Maecenas, singing of the fall of Troy.",
+        "how reliable is the ancient evidence for Nero's reign?", ["3 Suetonius's rumour; Tacitus doubts it.", "1 Fire; rebuilding.", "Judgement."]),
+    E30("nero", "How far was Nero responsible for his own downfall?", ["Murders, extravagance, artistic performances.", "Revolts, provincial governors.", "3 Tacitus, Suetonius, Dio."]),
+    E30("nero", "'The early years of Nero's reign were a golden age.' How far do you agree?", ["Quinquennium; Seneca.", "Britannicus' death (55).", "3 Sources."]),
+    # ---------------------------------------------------------- Roman sources
+    X10("roman-sources", "Explain how useful coins are for understanding the image of the Julio-Claudian emperors.", ["Propaganda messages; dating.", "Limits.", "2 Judgement."]),
+    X10("roman-sources", "Explain how reliable Tacitus is as a source for the Julio-Claudians.", ["Senatorial perspective; 'sine ira et studio'.", "Innuendo.", "2 Judgement."]),
+    X10("roman-sources", "Explain the value of the Res Gestae as a source for Augustus's reign.", ["Augustus's own words; omissions.", "2 Judgement."]),
+    SRC("roman-sources", TA, "1.1", "Tacitus says that the histories of Tiberius, Gaius, Claudius and Nero were falsified through fear while they lived, and written with fresh hatred after they died; he will therefore write without anger or partisanship.",
+        "how far can the ancient historians be trusted on the Julio-Claudian emperors?", ["3 Tacitus's claim versus practice.", "1 Suetonius, Dio, Velleius.", "Judgement."]),
+    E30("roman-sources", "How far do the ancient sources give a fair picture of the Julio-Claudian emperors?", ["Senatorial bias; propaganda.", "Material evidence.", "3 Evaluation."]),
+]

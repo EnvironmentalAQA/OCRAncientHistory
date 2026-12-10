@@ -1,0 +1,2122 @@
+[
+ {
+  "paper": "01",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "OCR-H007-01-QP-JUN22.pdf",
+  "ms": "OCR-H007-01-MS-JUN22.pdf",
+  "er": "OCR-H007-01-ER-JUN22.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "01-JUN22-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "How effective were the strategies of Sparta during the Archidamian War (431–421 BC)?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN22-01.png",
+    "size": [
+     774,
+     40
+    ],
+    "ms_page": 8,
+    "ms_img": "01-JUN22-01-ms.png",
+    "ms_size": [
+     959,
+     1170
+    ]
+   },
+   {
+    "id": "01-JUN22-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passages. In the following winter Aristides, the son of Archippus, one of the commanders of the Athenian ships which were sent out to collect money from the allies, captured at Eion, on the Strymon, a Persian called Artaphernes, who was on his way to Sparta from the King of Persia. He was taken to Athens, and there the Athenians had his dispatches translated from the Assyrian characters and read them. A number of subjects were mentioned, 5 but the main point for the Spartans was this – that the King did not understand what they wanted, since the many ambassadors who had come to him all said different things: if, therefore, they had definite proposals to make, they were to send him some delegates with this Persian. Afterwards the Athenians sent Artaphernes back in a trireme to Ephesus and sent some ambassadors with him. There, however, they heard that 10 Artaxerxes, the son of Xerxes, had just died (his death took place just about this time), and they returned home. Thucydides, The History of the Peloponnesian War , 4.50 We are the people who first made a treaty with the Great King – I must remind you of past events in order to give you the best advice – and agreed to friendship for all time, a treaty which Epilykos son of Tisander, my mother’s brother, was responsible for as ambassador, and then, persuaded by the King’s banished subject Amorges, we cast off the King’s power, as if it was worth nothing, and took up the friendship of Amorges, 5 considering him to be stronger. Andokides 3.29 On the basis of these passages and other sources you have studied, to what extent did both the Spartans and the Athenians seek the help of the Persians during the Peloponnesian War?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN22-02.png",
+    "size": [
+     774,
+     616
+    ],
+    "ms_page": 10,
+    "ms_img": "01-JUN22-02-ms.png",
+    "ms_size": [
+     959,
+     1598
+    ]
+   },
+   {
+    "id": "01-JUN22-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How effective was the Thirty Years’ Peace of 446–445 BC in resolving the conflicts between the various cities of mainland Greece? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN22-03.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 13,
+    "ms_img": "01-JUN22-03-ms.png",
+    "ms_size": [
+     959,
+     2176
+    ]
+   },
+   {
+    "id": "01-JUN22-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘Persian desire for expansion and conquest made conflict with the cities of mainland Greece inevitable.’ To what extent do you agree with this statement? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN22-04.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 17,
+    "ms_img": "01-JUN22-04-ms.png",
+    "ms_size": [
+     959,
+     2641
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "OCR-H007-01-QP-JUN23.pdf",
+  "ms": "OCR-H007-01-MS-JUN23.pdf",
+  "er": "OCR-H007-01-ER-JUN23.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "01-JUN23-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "How far did the Sicilian Expedition damage Athens’ ability to win the Peloponnesian war?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN23-01.png",
+    "size": [
+     774,
+     40
+    ],
+    "ms_page": 8,
+    "ms_img": "01-JUN23-01-ms.png",
+    "ms_size": [
+     1023,
+     1172
+    ]
+   },
+   {
+    "id": "01-JUN23-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passages. Darius the king says: ‘When Ahura Mazda saw this earth in commotion, he thereafter bestowed it upon me, he made me king. I am king. By the favour of Ahura Mazda I subdued it; they did what I said, as was my desire. If now you should think “How many are the countries which Darius the king held?”, look at the sculptures of those who bear the throne, then you will know. Then it will become known to you: the spear of a Persian 5 man has gone far. Then shall it become known to you: a Persian man has given battle far indeed from Persia.’ Naqs-e Rustam inscription, No. 1 section 4 I am Xerxes, the Great King, king of kings, king of lands containing many men, king of this great earth far and wide, son of Darius the king, an Achaemenid. Xerxes the king says: ‘By the favour of Ahura Mazda, I built this Gate of All Lands. Much other good (construction) was built within this (city of) Parsa, which I built and which my father built. Whatever good construction is seen, we built all that by the grace of Ahura 5 Mazda.’ Xerxes’ inscription from Persepolis, sections 2–3 On the basis of these passages and other sources you have studied, to what extent was the individual ambition of the Persian Kings a factor in their decisions to attack Greece?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN23-02.png",
+    "size": [
+     774,
+     518
+    ],
+    "ms_page": 10,
+    "ms_img": "01-JUN23-02-ms.png",
+    "ms_size": [
+     1023,
+     1562
+    ]
+   },
+   {
+    "id": "01-JUN23-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent was the attitude of the Spartans towards the Athenians between 479–445 BC always one of aggression? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN23-03.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 13,
+    "ms_img": "01-JUN23-03-ms.png",
+    "ms_size": [
+     1023,
+     1862
+    ]
+   },
+   {
+    "id": "01-JUN23-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The Archidamian War 431–421 BC with Sparta would have been concluded more quickly and successfully for the Athenians had Pericles not died of the Plague.’ To what extent do you agree with this view? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN23-04.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 16,
+    "ms_img": "01-JUN23-04-ms.png",
+    "ms_size": [
+     1023,
+     2600
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "OCR-H007-01-QP-JUN24.pdf",
+  "ms": "OCR-H007-01-MS-JUN24.pdf",
+  "er": "OCR-H007-01-ER-JUN24.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "01-JUN24-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Explain how far medism by some Greek states affected the Hellenic League."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN24-01.png",
+    "size": [
+     774,
+     39
+    ],
+    "ms_page": 7,
+    "ms_img": "01-JUN24-01-ms.png",
+    "ms_size": [
+     1023,
+     1178
+    ]
+   },
+   {
+    "id": "01-JUN24-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passage. © Robin Osborne, The Athenian Empire, p44-45, LACTOR, 2000. Item removed due to third party copyright restrictions.Permission to reproduce all copyright material has been applied for. In some cases, efforts to contact copyright-holders have been unsuccessful and 1 Khalkidians can also be spelt as Chalcidians 2 Khalkis can also be spelt as Chalkis On the basis of this passage and other sources you have studied, how oppressive were Athenian relations with her allies?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN24-02.png",
+    "size": [
+     774,
+     560
+    ],
+    "ms_page": 9,
+    "ms_img": "01-JUN24-02-ms.png",
+    "ms_size": [
+     1023,
+     1437
+    ]
+   },
+   {
+    "id": "01-JUN24-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far was the behaviour of Sparta and her allies responsible for the outbreak of the Peloponnesian War in 431 BC? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN24-03.png",
+    "size": [
+     774,
+     117
+    ],
+    "ms_page": 12,
+    "ms_img": "01-JUN24-03-ms.png",
+    "ms_size": [
+     1023,
+     2401
+    ]
+   },
+   {
+    "id": "01-JUN24-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The Peace of Nicias (421 BC) was completely ineffective in solving the issues between the Greek states.’ How far do you agree with this statement? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN24-04.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 16,
+    "ms_img": "01-JUN24-04-ms.png",
+    "ms_size": [
+     1023,
+     2128
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "OCR-H007-01-QP-JUN25.pdf",
+  "ms": "OCR-H007-01-MS-JUN25.pdf",
+  "er": "OCR-H007-01-ER-JUN25.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "01-JUN25-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Explain the effect the events around the revolt of Samos had on the relations between Greek states in the period 440–431 BC."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN25-01.png",
+    "size": [
+     774,
+     59
+    ],
+    "ms_page": 8,
+    "ms_img": "01-JUN25-01-ms.png",
+    "ms_size": [
+     1023,
+     1146
+    ]
+   },
+   {
+    "id": "01-JUN25-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passages. As for what you will gain and what you will force Athens to lose if you fortify Decelea, I shall merely summarise the most important points, omitting many others. Most of the property in the area will come into your hands, some by capture, some without your having to move a finger. Athens will immediately be deprived of her revenues from the silver mines at Laurium and from what 5 she gets at present from the land and from the law‑courts. Most important of all, she will lose her tribute from the allies, since they will pay it in much less regularly and will cease to be overawed by Athens herself once they see that you are now really making war seriously. Thucydides, The History of the Peloponnesian War , 6.91 The position was that, ever since Decelea had first been fortified by the whole of the invading army during the summer and had then been used as a hostile post against the country, with garrisons from the various cities relieving each other at fixed intervals, Athens had suffered a great deal. Indeed, the occupation of Decelea, resulting, as it did, in so much devastation of property and loss of 5 manpower, was one of the chief reasons for the decline of Athenian power. Thucydides, The History of the Peloponnesian War , 7.27 On the basis of these passages and other sources you have studied, how important a factor was the Spartan occupation of Decelea in the eventual defeat of Athens?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN25-02.png",
+    "size": [
+     774,
+     573
+    ],
+    "ms_page": 10,
+    "ms_img": "01-JUN25-02-ms.png",
+    "ms_size": [
+     1023,
+     1596
+    ]
+   },
+   {
+    "id": "01-JUN25-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘It was the formation of the Hellenic League under the leadership of Sparta which was the key factor in the defeat of the Persians in 480–479 BC.’ To what extent do you agree with this statement? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN25-03.png",
+    "size": [
+     774,
+     156
+    ],
+    "ms_page": 13,
+    "ms_img": "01-JUN25-03-ms.png",
+    "ms_size": [
+     1023,
+     1866
+    ]
+   },
+   {
+    "id": "01-JUN25-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent do you agree that Persia was the greatest influence on the foreign policy of the Greek states in the period 477 to 446 BC? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "01-JUN25-04.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 16,
+    "ms_img": "01-JUN25-04-ms.png",
+    "ms_size": [
+     1023,
+     2604
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "OCR-H007-02-QP-JUN22.pdf",
+  "ms": "OCR-H007-02-MS-JUN22.pdf",
+  "er": "OCR-H007-02-ER-JUN22.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "02-JUN22-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "How important to Augustus is the idea of tradition in the Res Gestae?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN22-01.png",
+    "size": [
+     774,
+     40
+    ],
+    "ms_page": 8,
+    "ms_img": "02-JUN22-01-ms.png",
+    "ms_size": [
+     1023,
+     974
+    ]
+   },
+   {
+    "id": "02-JUN22-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passage. Now Sejanus was growing more powerful and more formidable all the time; as a result, the senators and all the other sections of Roman society treated him as if he were actually emperor, while they had only contempt for Tiberius. When Tiberius learned this, he neither treated the matter lightly nor avoided the issue; he was 5 afraid that they might declare Sejanus emperor outright. As a result, he did nothing openly, to be sure. For Sejanus had completely won over the entire Praetorian Guard and had gained the favour of the senators, partly by benefactions, partly by the hopes that he inspired, and partly by intimidation. In addition, he had won over all Tiberius’ close associates so completely to his side that they immediately reported to him absolutely everything the emperor said or did, 10 whereas no-one told Tiberius what Sejanus was up to. So Tiberius changed his line of attack: he appointed Sejanus consul, named him ‘Sharer of my Cares’, kept on calling him ‘My Sejanus’ and used it openly in letters addressed to the senate and to the people. Dio, Roman History 58:4.1–3 On the basis of this passage and other sources you have studied, how far was the ambition of Sejanus a serious threat to the state?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN22-02.png",
+    "size": [
+     774,
+     509
+    ],
+    "ms_page": 10,
+    "ms_img": "02-JUN22-02-ms.png",
+    "ms_size": [
+     1023,
+     1216
+    ]
+   },
+   {
+    "id": "02-JUN22-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far did the credibility of the Julio-Claudian emperors depend on their military successes? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN22-03.png",
+    "size": [
+     774,
+     99
+    ],
+    "ms_page": 12,
+    "ms_img": "02-JUN22-03-ms.png",
+    "ms_size": [
+     1023,
+     1874
+    ]
+   },
+   {
+    "id": "02-JUN22-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How successful were the emperors of this period in dealing with the problems facing the city of Rome? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN22-04.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 15,
+    "ms_img": "02-JUN22-04-ms.png",
+    "ms_size": [
+     1023,
+     2092
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "OCR-H007-02-QP-JUN23.pdf",
+  "ms": "OCR-H007-02-MS-JUN23.pdf",
+  "er": "OCR-H007-02-ER-JUN23.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "02-JUN23-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "How beneficial to Claudius was the Roman invasion of Britain?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN23-01.png",
+    "size": [
+     774,
+     40
+    ],
+    "ms_page": 8,
+    "ms_img": "02-JUN23-01-ms.png",
+    "ms_size": [
+     1023,
+     1172
+    ]
+   },
+   {
+    "id": "02-JUN23-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passage. On one side was Augustus Caesar, leading the Italians To battle together with Senate and People, the Penates And the great gods, standing on the high poop, while from his brow Twin flames shot joyfully upward, and on his helmet his father’s star appeared. 5 On the other wing, Agrippa, with the winds and the gods on his side, Stood aloft, leading his line, and -that proud badge of war- His temples adorned with the ships’ beaks of the naval crown. On the other side, with barbarous arms and a motley array, Antony, returned in conquest from the eastern peoples and the Red Sea, 10 Brought Egypt into the battle, the might of the Orient, far-away Bactria, While (for shame!) an Egyptian wife followed behind. The queen herself could be seen, having summoned the winds, To be opening her sails and now, even now, to have loosened the ropes. Amid carnage, and pale at the prospect of death, the fire-god 15 Had portrayed her carried along by the waves and the north-west wind. Virgil, Aeneid 8. 678-688, 707–710 [LACTOR 17] On the basis of this passage, and other sources you have studied, how consistent is the portrayal of the victory over Antony and Cleopatra at Actium?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN23-02.png",
+    "size": [
+     774,
+     529
+    ],
+    "ms_page": 10,
+    "ms_img": "02-JUN23-02-ms.png",
+    "ms_size": [
+     1023,
+     1597
+    ]
+   },
+   {
+    "id": "02-JUN23-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far does the evidence help us to understand the attitudes of the emperors towards religion? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN23-03.png",
+    "size": [
+     774,
+     99
+    ],
+    "ms_page": 13,
+    "ms_img": "02-JUN23-03-ms.png",
+    "ms_size": [
+     1023,
+     1871
+    ]
+   },
+   {
+    "id": "02-JUN23-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘While his mother was alive Nero ruled well. After her death, he failed to meet all the challenges of his reign.’ To what extent do you agree with this view? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN23-04.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 16,
+    "ms_img": "02-JUN23-04-ms.png",
+    "ms_size": [
+     1023,
+     2600
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "OCR-H007-02-QP-JUN24.pdf",
+  "ms": "OCR-H007-02-MS-JUN24.pdf",
+  "er": "OCR-H007-02-ER-JUN24.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "02-JUN24-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "How effectively did Tiberius deal with the threat caused by the mutinies of the Roman army in AD 14?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN24-01.png",
+    "size": [
+     774,
+     59
+    ],
+    "ms_page": 8,
+    "ms_img": "02-JUN24-01-ms.png",
+    "ms_size": [
+     1023,
+     1176
+    ]
+   },
+   {
+    "id": "02-JUN24-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passages. From The Twelve Casears: Suetonius by Suetonius, translated by Robert Graves, published by Penguin Classics. Copyright © Robert Graves, 1956. Reprinted by permission of Penguin Books Limited. (UK Rights only) Item removed due to additional country third party copy On the basis of these passages and other sources you have studied, how important to Nero was his public image?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN24-02.png",
+    "size": [
+     774,
+     571
+    ],
+    "ms_page": 10,
+    "ms_img": "02-JUN24-02-ms.png",
+    "ms_size": [
+     1023,
+     1434
+    ]
+   },
+   {
+    "id": "02-JUN24-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How useful is the non-literary evidence for our understanding of the reigns of the Julio-Claudian emperors? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN24-03.png",
+    "size": [
+     774,
+     117
+    ],
+    "ms_page": 13,
+    "ms_img": "02-JUN24-03-ms.png",
+    "ms_size": [
+     1023,
+     1955
+    ]
+   },
+   {
+    "id": "02-JUN24-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far do you agree that no emperor had a successful plan for succession? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN24-04.png",
+    "size": [
+     774,
+     97
+    ],
+    "ms_page": 17,
+    "ms_img": "02-JUN24-04-ms.png",
+    "ms_size": [
+     1023,
+     2166
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "OCR-H007-02-QP-JUN25.pdf",
+  "ms": "OCR-H007-02-MS-JUN25.pdf",
+  "er": "OCR-H007-02-ER-JUN25.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "02-JUN25-01",
+    "q": 1,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Explain the various methods used by the emperors to appeal to the ordinary people of Rome."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN25-01.png",
+    "size": [
+     774,
+     59
+    ],
+    "ms_page": 8,
+    "ms_img": "02-JUN25-01-ms.png",
+    "ms_size": [
+     1023,
+     1177
+    ]
+   },
+   {
+    "id": "02-JUN25-02",
+    "q": 2,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the following passage. Could anyone list in detail all that has been achieved over the last sixteen years, since it is perfectly apparent to the hearts and minds of us all? Caesar deified his father not so much by imperial decree as by his own display of religious devotion. … Respect has been restored to public life; political conspiracy eliminated from it. Scheming for high office has been banished from elections, factional strife 5 from the senate; justice, fairness and commitment to hard work, qualities long buried and forgotten, have been brought back to the body politic. … Good deeds are admired; evil deeds punished. Blind chance has brought losses to citizens and cities alike; the emperor’s generosity has made their losses his own. …Influence gives way to fairness; 10 ambition to merit. Our best of emperors is teaching his citizens by example to do what is right; his power makes him supreme; his example is greater still. Velleius Paterculus 2:126.1–126.4 [LACTOR 19] On the basis of this passage and other sources you have studied, how fair an assessment of the reign of Tiberius does Velleius present?"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN25-02.png",
+    "size": [
+     774,
+     456
+    ],
+    "ms_page": 10,
+    "ms_img": "02-JUN25-02-ms.png",
+    "ms_size": [
+     1023,
+     1798
+    ]
+   },
+   {
+    "id": "02-JUN25-03",
+    "q": 3,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How reliable is the presentation of Claudius in the sources? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN25-03.png",
+    "size": [
+     774,
+     98
+    ],
+    "ms_page": 13,
+    "ms_img": "02-JUN25-03-ms.png",
+    "ms_size": [
+     1023,
+     1872
+    ]
+   },
+   {
+    "id": "02-JUN25-04",
+    "q": 4,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far do you agree that the senate’s power and influence declined during this period? You must use and analyse the ancient sources you have studied as well as supporting your answer with your own knowledge."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "02-JUN25-04.png",
+    "size": [
+     774,
+     98
+    ],
+    "ms_page": 16,
+    "ms_img": "02-JUN25-04-ms.png",
+    "ms_size": [
+     1023,
+     2110
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "11",
+  "series": "NOV21",
+  "label": "November 2021",
+  "qp": "OCR-H407-11-QP-NOV21.pdf",
+  "ms": "OCR-H407-11-MS-NOV21.pdf",
+  "er": null,
+  "total": 80,
+  "items": [
+   {
+    "id": "11-NOV21-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and",
+    "option": "between Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent do you agree that the Athenian victory in the Battle of Marathon (490 BC) changed the relationships between the Greek city-states and Persia? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-NOV21-01.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 4,
+    "ms_img": "11-NOV21-01-ms.png",
+    "ms_size": [
+     1023,
+     1871
+    ]
+   },
+   {
+    "id": "11-NOV21-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and",
+    "option": "between Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "Between 431 BC and 411 BC, how far did the Athenians follow the strategy suggested by Pericles at the beginning of the Peloponnesian War? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-NOV21-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 7,
+    "ms_img": "11-NOV21-02-ms.png",
+    "ms_size": [
+     1023,
+     1727
+    ]
+   },
+   {
+    "id": "11-NOV21-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and",
+    "option": "between Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. Lysander … had realised, as had King Agis earlier, that the Spartans could only win the war by starving the Athenians into submission, and that this could only be achieved by cutting off their grain supply from the Black Sea. The inexperience of the Athenian generals and the skill of Lysander brought about the total defeat of the Athenian navy at Aegospotamoi, in the Hellespont opposite Lampsacus, in the late summer of 405. After 5 that, it was only a matter of time before the Athenians, blockaded on land by the forces of King Agis from Decelea and King Pausanias from the Peloponnese, and by sea by Lysander’s navy, surrendered in the first half of 404. Cyrus’ wholehearted support of the Spartans, especially in the supply of Persian gold, proved to be the decisive factor in helping the Spartans to defeat the Athenians in the Ionian War. 10 T. Buckley, Aspects of Greek History 750–323 BC How convincing do you find T. Buckley’s interpretation of the reasons why Athens lost the Peloponnesian War? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate T. Buckley’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-NOV21-03.png",
+    "size": [
+     774,
+     426
+    ],
+    "ms_page": 10,
+    "ms_img": "11-NOV21-03-ms.png",
+    "ms_size": [
+     1023,
+     1335
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "11",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "OCR-H407-11-QP-JUN22.pdf",
+  "ms": "OCR-H407-11-MS-JUN22.pdf",
+  "er": "OCR-H407-11-ER-JUN22.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "11-JUN22-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent do you think fear of Persia dominated the relationships between Greek states during the period 478 to 446 BC? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN22-01.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 7,
+    "ms_img": "11-JUN22-01-ms.png",
+    "ms_size": [
+     1023,
+     1797
+    ]
+   },
+   {
+    "id": "11-JUN22-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘Thucydides was essentially correct that it was the growth of Athenian power which led to the outbreak of the Peloponnesian War in 431 BC.’ To what extent do you agree with this view? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN22-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 10,
+    "ms_img": "11-JUN22-02-ms.png",
+    "ms_size": [
+     1023,
+     1661
+    ]
+   },
+   {
+    "id": "11-JUN22-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. There was nothing inevitable about the Spartans’ ultimate victory in the war. Darius died in 404. Had the Athenians not been so careless at Aegospotami… the withdrawal of Persian support that would probably have attended on the king’s death would seriously have compromised the Spartans’ chances of winning. On the other hand, the long war taught Sparta a vital lesson about the centrality of naval power. When Sparta became a naval 5 power, the Athenians lost an important advantage, lost the war, and lost their empire. S.B. Pomeroy, S.M. Burstein, W. Donlan & J.T. Roberts, A Brief History of Ancient Greece How convincing do you find the authors’ interpretation of the reasons why Sparta won the Peloponnesian War? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate the authors’ interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN22-03.png",
+    "size": [
+     774,
+     354
+    ],
+    "ms_page": 13,
+    "ms_img": "11-JUN22-03-ms.png",
+    "ms_size": [
+     1023,
+     1335
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "11",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "OCR-H407-11-QP-JUN23.pdf",
+  "ms": "OCR-H407-11-MS-JUN23.pdf",
+  "er": "OCR-H407-11-ER-JUN23.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "11-JUN23-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent do the sources support the view that the Spartans always acted only in their own interests in the period 425–404 BC? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN23-01.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 8,
+    "ms_img": "11-JUN23-01-ms.png",
+    "ms_size": [
+     1023,
+     2375
+    ]
+   },
+   {
+    "id": "11-JUN23-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘It was the unity which the Greeks showed against the Persians between 492 and 479 BC which was the key factor in their victory.’ To what extent do you agree with this view? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer Question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN23-02.png",
+    "size": [
+     774,
+     187
+    ],
+    "ms_page": 12,
+    "ms_img": "11-JUN23-02-ms.png",
+    "ms_size": [
+     1023,
+     2376
+    ]
+   },
+   {
+    "id": "11-JUN23-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. In so far as anyone can be held immediately responsible for the outbreak of the war which did so much to eat away the great achievements of fifth-century Greece, I think it is the Spartans (and their allies, in particular the Corinthians) who must bear the blame. We know from Thucydides (7.18.2–3) that the Spartans themselves later realised they had been at fault in 432–1. It may well be that the Spartans and most of their allies conceived 5 themselves as fighting to stop Athens from further increasing her power or wealth, which might take place at their expense; but this, of course, does not excuse them from breaking the Thirty Years Peace and resorting to war. G.E.M. de Ste. Croix, The Origins of the Peloponnesian War (adapted) How convincing do you find G.E.M. de Ste. Croix’s interpretation of who was responsible for the outbreak of war in 431 BC? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate G.E.M. de Ste. Croix’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN23-03.png",
+    "size": [
+     774,
+     393
+    ],
+    "ms_page": 16,
+    "ms_img": "11-JUN23-03-ms.png",
+    "ms_size": [
+     1023,
+     1699
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "11",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "OCR-H407-11-QP-JUN24.pdf",
+  "ms": "OCR-H407-11-MS-JUN24.pdf",
+  "er": "OCR-H407-11-ER-JUN24.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "11-JUN24-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The emergence of Athens as a superior naval power significantly affected relations with other states in the period 478–446 BC.’ To what extent do the sources support this view? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN24-01.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 8,
+    "ms_img": "11-JUN24-01-ms.png",
+    "ms_size": [
+     1023,
+     2445
+    ]
+   },
+   {
+    "id": "11-JUN24-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How important was the quality of the leadership of Athens and Sparta in the events of the period 446–404 BC? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer Question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN24-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 13,
+    "ms_img": "11-JUN24-02-ms.png",
+    "ms_size": [
+     1023,
+     2359
+    ]
+   },
+   {
+    "id": "11-JUN24-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492–404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. © Barry Strauss, The Battle of Salamis, p240, Simon & Schuster, 2005.Item removed due to third party copyright restrictions. How convincing do you find B. Strauss’ interpretation of the importance of the battles of Salamis and Plataea for the Greeks’ final victory in the war against Xerxes? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate B. Strauss’ interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN24-03.png",
+    "size": [
+     774,
+     465
+    ],
+    "ms_page": 17,
+    "ms_img": "11-JUN24-03-ms.png",
+    "ms_size": [
+     1023,
+     1884
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "11",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "OCR-H407-11-QP-JUN25.pdf",
+  "ms": "OCR-H407-11-MS-JUN25.pdf",
+  "er": "OCR-H407-11-ER-JUN25.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "11-JUN25-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492– 404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The Persians were consistent in their policy and actions towards the Greek states from 492–431 BC.’ To what extent do the sources support this statement? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN25-01.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 8,
+    "ms_img": "11-JUN25-01-ms.png",
+    "ms_size": [
+     1024,
+     2947
+    ]
+   },
+   {
+    "id": "11-JUN25-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492– 404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far would you agree that the Peace of Nicias of 421 BC was always the most likely outcome of the first ten years of the Peloponnesian War? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer Question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN25-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 15,
+    "ms_img": "11-JUN25-02-ms.png",
+    "ms_size": [
+     1024,
+     2453
+    ]
+   },
+   {
+    "id": "11-JUN25-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: Relations between Greek states and between",
+    "option": "Greek and non-Greek states, 492– 404 BC",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. So the Megarian decree had economic effects, and was surely intended to. Of course the Athenians took good care not to be wrongfooted morally: hence a religious aspect was needed for the punishment of an ostensibly religious offence. … But the Megarian decree was seen, with justification, as Athenian aggression, and Corinth, remembering the 460s, must have thought Athens was up to her old intrigues. … It seems then that for much 5 of the 430s war looked imminent, and to that extent Thucydides, who under-reports the earlier stirrings and expansion, should be corrected. But his general picture of Athenian expansion, forcing the Spartans to war, stands. S. Hornblower, The Greek World 479–323 BC (adapted) How convincing do you find Hornblower’s interpretation of the Megarian decree and the reasons for the outbreak of the Peloponnesian War? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate Hornblower’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "11-JUN25-03.png",
+    "size": [
+     774,
+     387
+    ],
+    "ms_page": 21,
+    "ms_img": "11-JUN25-03-ms.png",
+    "ms_size": [
+     1024,
+     2342
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "21",
+  "series": "NOV21",
+  "label": "November 2021",
+  "qp": "OCR-H407-21-QP-NOV21.pdf",
+  "ms": "OCR-H407-21-MS-NOV21.pdf",
+  "er": null,
+  "total": 80,
+  "items": [
+   {
+    "id": "21-NOV21-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How useful is the evidence for our understanding of attitudes towards the Imperial Cult during this period? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-NOV21-01.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 4,
+    "ms_img": "21-NOV21-01-ms.png",
+    "ms_size": [
+     1023,
+     2033
+    ]
+   },
+   {
+    "id": "21-NOV21-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘Claudius was a more effective and successful emperor than Tiberius.’ To what extent is this a fair assessment? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-NOV21-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 8,
+    "ms_img": "21-NOV21-02-ms.png",
+    "ms_size": [
+     1023,
+     2225
+    ]
+   },
+   {
+    "id": "21-NOV21-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. Augustus’ claim was not at all that he had set back the clock to some fictitious date in the Roman past and revived the authentic traditional constitution. On the contrary, he claimed to have placed himself within a long tradition of evolution, to have scoured the past for the best precedents to solve present problems, and to have offered to future generations a series of new solutions and new precedents for imitation. … When he spoke of the ‘new 5 status’ the foundations of which he felt he had laid, he did not mean that he had given Rome a ‘new constitution’, but a new version of an old constitution which was founded on deep respect for the past, … Just as it is possible to replace over the course of time the parts of a car one by one, until nothing remains of the original machine, and yet to continue to regard it as the 10 same car … it is reasonable to think of Augustus as ‘restoring’ the Republic, although substantially overhauling and replacing a good many of its parts. It is pedantry to complain that he did not restore the status quo that had existed immediately before the civil wars: he did not claim to be doing so. A. Wallace-Hadrill, Augustan Rome (adapted) How convincing do you find Wallace-Hadrill’s interpretation that Augustus gave Rome ‘a new version of an old constitution’? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate Wallace-Hadrill’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-NOV21-03.png",
+    "size": [
+     774,
+     527
+    ],
+    "ms_page": 12,
+    "ms_img": "21-NOV21-03-ms.png",
+    "ms_size": [
+     1023,
+     1345
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "21",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "OCR-H407-21-QP-JUN22.pdf",
+  "ms": "OCR-H407-21-MS-JUN22.pdf",
+  "er": "OCR-H407-21-ER-JUN22.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "21-JUN22-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "How far does the evidence help us to understand the aims of those who tried to control the succession throughout this period? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN22-01.png",
+    "size": [
+     774,
+     118
+    ],
+    "ms_page": 7,
+    "ms_img": "21-JUN22-01-ms.png",
+    "ms_size": [
+     1023,
+     1971
+    ]
+   },
+   {
+    "id": "21-JUN22-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent were the emperors of this period successful in their military and political aims in the provinces? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN22-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 11,
+    "ms_img": "21-JUN22-02-ms.png",
+    "ms_size": [
+     1023,
+     2047
+    ]
+   },
+   {
+    "id": "21-JUN22-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. The transformation of taste to accommodate imperial rule is nowhere more obvious than in the wholesale adoption by people in Rome of the religious reforms of the principate…. Presumably the provision of food by the princeps at these ceremonies helped to stimulate enthusiasm, but the thousands of extant private dedications… reveal the extent to which the religious atmosphere of the principate was adopted by the urban populace – precisely 5 because they felt that the new, peaceful society into which the emperors invited them really was theirs to enjoy. …for ordinary people public entertainment came in the form of shows, of which the most popular in the theatre were mimes, a form of comedy…. For special occasions, nothing surpassed chariot racing and the amphitheatre. In Rome, imperial generosity 10 enshrined these different forms of entertainment in public buildings of increasing size and magnificence…. These were the changes in the imperial city which made the place pleasanter to live in for the mass of its inhabitants. There was more water, brought by efficiently administered aqueducts. Public baths abounded and could be used by all. There were public gardens 15 for the people to stroll in. The vigiles kept at least a token guard against fire and violence. …For those with a modicum of wealth, it had become a civilised place in which to live. M. Goodman, The Roman World 44 BC–AD 180 (adapted) How convincing do you find Goodman’s interpretation that, for the inhabitants of Imperial Rome, ‘it had become a civilised place in which to live’? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate Goodman’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN22-03.png",
+    "size": [
+     774,
+     604
+    ],
+    "ms_page": 15,
+    "ms_img": "21-JUN22-03-ms.png",
+    "ms_size": [
+     1023,
+     1771
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "21",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "OCR-H407-21-QP-JUN23.pdf",
+  "ms": "OCR-H407-21-MS-JUN23.pdf",
+  "er": "OCR-H407-21-ER-JUN23.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "21-JUN23-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The sources fail to provide an adequate assessment of the reigns of the emperors Gaius and Nero.’ How far do you agree with this view? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN23-01.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 8,
+    "ms_img": "21-JUN23-01-ms.png",
+    "ms_size": [
+     1023,
+     2645
+    ]
+   },
+   {
+    "id": "21-JUN23-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent do you agree that the Senate and senators had only themselves to blame for the decline in their status and power under the principate? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer Question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN23-02.png",
+    "size": [
+     774,
+     167
+    ],
+    "ms_page": 14,
+    "ms_img": "21-JUN23-02-ms.png",
+    "ms_size": [
+     1023,
+     2465
+    ]
+   },
+   {
+    "id": "21-JUN23-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. Claudius wanted to rule well, and in many respects he achieved his desire. Yet the main trend of the surviving literary tradition about his rule is contemptuous when it is not hostile, and depicts him as the victim of unscrupulous exploitation by his ambitious freedmen and scheming wives, … But luckily sufficient imperial enactments survive in inscriptions and papyri to reveal the thought of Claudius himself and these…show that he possessed 5 great administrative common sense. He not only showed skill in his choice of efficient freedmen-servants and outstanding generals (as Corbulo, Vespasian, Hosidius Geta and Suetonius Paulinus), but he also impressed his own mind and policy upon public affairs. In the last few years of his reign, however, his powers began to fail and the traditional view of him as a pawn in the hands of more determined men and women approximates more 10 closely to the truth. H.H. Scullard, From the Gracchi to Nero (adapted) How convincing do you find Scullard’s interpretation of Claudius’ character and abilities? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate Scullard’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN23-03.png",
+    "size": [
+     774,
+     436
+    ],
+    "ms_page": 18,
+    "ms_img": "21-JUN23-03-ms.png",
+    "ms_size": [
+     1023,
+     1888
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "21",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "OCR-H407-21-QP-JUN24.pdf",
+  "ms": "OCR-H407-21-MS-JUN24.pdf",
+  "er": "OCR-H407-21-ER-JUN24.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "21-JUN24-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The Julio-Claudian emperors’ reigns always started well, became worse and then finished badly.’ How far do you agree with this view? You must consider the reigns of at least two emperors in your answer. You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN24-01.png",
+    "size": [
+     774,
+     176
+    ],
+    "ms_page": 8,
+    "ms_img": "21-JUN24-01-ms.png",
+    "ms_size": [
+     1023,
+     3075
+    ]
+   },
+   {
+    "id": "21-JUN24-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "In what ways and for what reasons did the Julio-Claudians try to maintain good relations with the ordinary people of Rome? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer Question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN24-02.png",
+    "size": [
+     774,
+     166
+    ],
+    "ms_page": 14,
+    "ms_img": "21-JUN24-02-ms.png",
+    "ms_size": [
+     1023,
+     2720
+    ]
+   },
+   {
+    "id": "21-JUN24-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio-Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. Augustus represented his pre-eminence as the means by which Rome could rediscover her traditions and disciplines and face the challenges that lay before her. Although clearly his position in the state was abnormal, his exceptional position was justified by the guarantee of social and political order that he brought. … That bargain entailed a take-over of the Roman state… in which the old Roman 5 Republic … was absorbed and managed by the emperor. Augustus established a form of dependency in which the atypical position of the emperor was necessary to protect and preserve the political values of Rome, values which were traditionally incompatible with the elevation of an individual to such a position. This is the paradox of the imperial settlement. …Behind the emperor lay his wealth and his legions. Power and political 10 ideology were mutually supportive and those who did not accept the ideology were bound to reflect on the power of the regime. To a considerable extent, that power had been displayed in its absence from late 22–19 BC: only Augustus could bring peace to Rome. R. Alston, Aspects of Roman History 31 BC–AD 117 (adapted) How convincing do you find Alston’s view that there was a ‘take-over of the Roman state in which the old Roman Republic was absorbed and managed by the emperor’? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate Alston’s view."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN24-03.png",
+    "size": [
+     774,
+     506
+    ],
+    "ms_page": 19,
+    "ms_img": "21-JUN24-03-ms.png",
+    "ms_size": [
+     1023,
+     1845
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "21",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "OCR-H407-21-QP-JUN25.pdf",
+  "ms": "OCR-H407-21-MS-JUN25.pdf",
+  "er": "OCR-H407-21-ER-JUN25.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "21-JUN25-01",
+    "q": 1,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio‑Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "To what extent did the reign of Tiberius set a pattern for the future direction of the principate? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN25-01.png",
+    "size": [
+     774,
+     98
+    ],
+    "ms_page": 8,
+    "ms_img": "21-JUN25-01-ms.png",
+    "ms_size": [
+     1023,
+     3059
+    ]
+   },
+   {
+    "id": "21-JUN25-02",
+    "q": 2,
+    "marks": 30,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio‑Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "‘The imperial women had very little influence during this period.’ How far do the sources support this view? You must use and analyse the ancient sources you have studied as well as your own knowledge to support your answer. Answer Question 3."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN25-02.png",
+    "size": [
+     774,
+     186
+    ],
+    "ms_page": 14,
+    "ms_img": "21-JUN25-02-ms.png",
+    "ms_size": [
+     1023,
+     2466
+    ]
+   },
+   {
+    "id": "21-JUN25-03",
+    "q": 3,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "A: The Julio‑Claudian Emperors, 31 BC–AD 68",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Read the interpretation below. The people most bitter about imperial rule were the aristocrats, who had lost the political power that had always belonged to their ancestors. The average Roman had never held more than a token share of this power and could not, therefore, grieve too deeply when the monarchy of the emperor replaced the aristocracy of the Senate. In fact, many Romans welcomed this new system of government because it brought peace, stability, 5 and therefore prosperity. In the republican period, the fate of the common man was frequently dependent on magistrates who changed every year and who were willing to sacrifice the welfare of other people to achieve their own political and financial ambitions. In the imperial period, affairs of state were conducted by bureaucrats, not politicians; by men who had served in one office for a long time and who had no illusions of securing 10 for themselves supreme control over the Roman world. J-A Shelton, As the Romans Did (adapted) How convincing do you find Shelton’s interpretation that the majority benefitted from the Julio-Claudian system of government because it brought ‘peace, stability, and therefore prosperity’? You must use your knowledge of the historical period and the ancient sources you have studied to analyse and evaluate Shelton’s interpretation."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "21-JUN25-03.png",
+    "size": [
+     774,
+     472
+    ],
+    "ms_page": 18,
+    "ms_img": "21-JUN25-03-ms.png",
+    "ms_size": [
+     1023,
+     2410
+    ]
+   }
+  ]
+ }
+]
